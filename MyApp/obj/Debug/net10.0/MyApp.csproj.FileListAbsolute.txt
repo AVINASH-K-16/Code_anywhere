@@ -1,0 +1,15 @@
+/workspaces/Code_anywhere/MyApp/bin/Debug/net10.0/MyApp
+/workspaces/Code_anywhere/MyApp/bin/Debug/net10.0/MyApp.deps.json
+/workspaces/Code_anywhere/MyApp/bin/Debug/net10.0/MyApp.runtimeconfig.json
+/workspaces/Code_anywhere/MyApp/bin/Debug/net10.0/MyApp.dll
+/workspaces/Code_anywhere/MyApp/bin/Debug/net10.0/MyApp.pdb
+/workspaces/Code_anywhere/MyApp/obj/Debug/net10.0/MyApp.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/Code_anywhere/MyApp/obj/Debug/net10.0/MyApp.AssemblyInfoInputs.cache
+/workspaces/Code_anywhere/MyApp/obj/Debug/net10.0/MyApp.AssemblyInfo.cs
+/workspaces/Code_anywhere/MyApp/obj/Debug/net10.0/MyApp.csproj.CoreCompileInputs.cache
+/workspaces/Code_anywhere/MyApp/obj/Debug/net10.0/MyApp.sourcelink.json
+/workspaces/Code_anywhere/MyApp/obj/Debug/net10.0/MyApp.dll
+/workspaces/Code_anywhere/MyApp/obj/Debug/net10.0/refint/MyApp.dll
+/workspaces/Code_anywhere/MyApp/obj/Debug/net10.0/MyApp.pdb
+/workspaces/Code_anywhere/MyApp/obj/Debug/net10.0/MyApp.genruntimeconfig.cache
+/workspaces/Code_anywhere/MyApp/obj/Debug/net10.0/ref/MyApp.dll
